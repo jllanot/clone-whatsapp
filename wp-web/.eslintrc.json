@@ -1,0 +1,5 @@
+{
+  "extends": ["@ec.com.kruger/eslint-config-kruger"],
+  "ignorePatterns": ["*.md", "node_modules/", "dist/", "src/app/services/"]
+
+}

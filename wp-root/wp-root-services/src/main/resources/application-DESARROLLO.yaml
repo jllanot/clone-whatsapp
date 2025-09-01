@@ -1,0 +1,33 @@
+---
+logging:
+  # pattern:
+  # console: %d{yyyy-MM-dd HH:mm:ss} %-5level %logger{36} - %msg%n
+  level:
+    root: INFO
+---
+server:
+  port: 8080
+  servlet:
+    context-path: /wpServices
+---
+keycloak:
+  server-url: https://apldev.favorita.ec/auth
+  realm: CFAVORITA-SSO-INTRANET
+  resource: BASE-WS
+  #client-secret: 42e6e349-c060-49a5-843e-e44cacb61d99
+---
+spring:
+  application:
+    name: wp-root-services
+  datasource:
+    type: com.zaxxer.hikari.HikariDataSource
+    url: ${DB_JDBC_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driverClassName: com.ibm.as400.access.AS400JDBCDriver
+    hikari:
+      connectionTestQuery: SELECT 1 FROM SYSIBM.SYSDUMMY1
+  jpa:
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.DB2Dialect

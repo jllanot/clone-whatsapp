@@ -1,0 +1,8 @@
+dependencyManagement {
+    dependencies {
+    }
+}
+configurations.configureEach {
+    exclude group: 'org.hibernate.orm', module: 'hibernate-core'
+    exclude group: 'org.hibernate', module: 'hibernate-core'
+}

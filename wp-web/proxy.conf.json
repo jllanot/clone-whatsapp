@@ -1,0 +1,27 @@
+{
+  "/wpServices": {
+    "target": "http://localhost:8080",
+    "secure": false,
+    "logLevel": "debug"
+  },
+  "/datosCorporativo": {
+    "target": "https://apldev.favorita.ec",
+    "secure": false,
+    "logLevel": "debug"
+  },
+  "/segFacAutComp": {
+    "target": "https://apldev.favorita.ec",
+    "secure": false,
+    "logLevel": "debug"
+  },
+  "/admLogin": {
+    "target": "https://apldev.favorita.ec",
+    "secure": false,
+    "logLevel": "debug"
+  },
+  "/apiCorpLoginExterno": {
+    "target": "https://aplpre.favorita.ec",
+    "secure": false,
+    "logLevel": "debug"
+  }
+}

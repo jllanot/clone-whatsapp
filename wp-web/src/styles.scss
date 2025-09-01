@@ -1,0 +1,45 @@
+/* You can add global styles to this file, and also import other style files */
+//smx styles
+@import "../node_modules/@ec.com.smx/kng-components-v3/styles/smx/themes/smx-red/theme.scss";
+@import "../node_modules/@ec.com.smx/kng-components-v3/styles/smx/smx.base.scss";
+//--
+//smx-internet styles
+//@import "../node_modules/@ec.com.smx/kng-components-v3/styles/smx-internet/themes/smx-internet-dark/theme.scss";
+//@import "../node_modules/@ec.com.smx/kng-components-v3/styles/smx-internet/smx-internet.base.scss";
+//--
+@import "font-awesome/css/font-awesome.min.css";
+@import "bootstrap/scss/bootstrap.scss";
+@import "primeng/resources/primeng.min.css";
+@import "primeng/resources/themes/nova/theme.css";
+@import "primeicons/primeicons.css";
+@import "ngx-toastr/toastr";
+@import "../node_modules/@ng-select/ng-select/scss/default.theme.scss";
+
+// Panel icons.
+.personsP {
+    background-image: url("assets/menu/relationship.png") !important;
+}
+
+.servicesP {
+    background-image: url("assets/menu/checklist.png") !important;
+}
+
+.parametersP {
+    background-image: url("assets/menu/item_configuration.png") !important;
+}
+
+.col-center {
+    text-align: center !important;
+}
+
+.p-datatable-table {
+    border-spacing: 0px;
+    width: 100%;
+    margin-bottom: 30px;
+    margin-top: -1px !important;
+}
+
+.p-datatable-responsive-scroll>.p-datatable-wrapper>table, .p-datatable-auto-layout>.p-datatable-wrapper>table {
+    margin-bottom: 30px !important;
+}
+
